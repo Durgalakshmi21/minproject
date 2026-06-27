@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emoji World 🌸</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ffd6e7,#fff1c7);
+}
+
+.container{
+width:380px;
+background:white;
+padding:25px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.15);
+text-align:center;
+}
+
+h1{
+color:#ff5f9e;
+margin-bottom:15px;
+}
+
+.emojis{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:10px;
+margin-bottom:20px;
+}
+
+.emojis button{
+font-size:28px;
+padding:10px;
+border:none;
+border-radius:15px;
+background:#fff0f7;
+cursor:pointer;
+transition:.3s;
+}
+
+.emojis button:hover{
+transform:scale(1.15);
+}
+
+.card{
+background:#fff8fc;
+padding:20px;
+border-radius:20px;
+}
+
+#emoji{
+font-size:60px;
+margin:10px 0;
+}
+
+#mood{
+font-size:24px;
+color:#ff5f9e;
+}
+
+#quote{
+margin-top:10px;
+color:#555;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌸 Emoji World 🌸</h1>
+
+<div class="emojis">
+
+<button onclick="showEmoji('happy')">😊</button>
+<button onclick="showEmoji('sad')">😭</button>
+<button onclick="showEmoji('cool')">😎</button>
+<button onclick="showEmoji('love')">🥰</button>
+
+<button onclick="showEmoji('sleepy')">😴</button>
+<button onclick="showEmoji('party')">🥳</button>
+<button onclick="showEmoji('angel')">😇</button>
+<button onclick="showEmoji('hug')">🤗</button>
+
+<button onclick="showEmoji('food')">😋</button>
+<button onclick="showEmoji('think')">🤔</button>
+<button onclick="showEmoji('wink')">😉</button>
+<button onclick="showEmoji('star')">🤩</button>
+
+</div>
+
+<div class="card">
+
+<div id="emoji">🌷</div>
+
+<h2 id="mood">Click Any Emoji</h2>
+
+<p id="quote">
+Choose an emoji to see its meaning ✨
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function showEmoji(type){
+
+if(type=="happy"){
+emoji.innerHTML="😊";
+mood.innerHTML="Happy";
+quote.innerHTML="Keep smiling, beautiful things are coming 🌸";
+}
+
+if(type=="sad"){
+emoji.innerHTML="😭";
+mood.innerHTML="Sad";
+quote.innerHTML="Every storm ends with a rainbow 🌈";
+}
+
+if(type=="cool"){
+emoji.innerHTML="😎";
+mood.innerHTML="Cool";
+quote.innerHTML="Stay confident and shine ✨";
+}
+
+if(type=="love"){
+emoji.innerHTML="🥰";
+mood.innerHTML="Love";
+quote.innerHTML="Spread kindness everywhere 💖";
+}
+
+if(type=="sleepy"){
+emoji.innerHTML="😴";
+mood.innerHTML="Sleepy";
+quote.innerHTML="Rest and recharge your energy 🌙";
+}
+
+if(type=="party"){
+emoji.innerHTML="🥳";
+mood.innerHTML="Party";
+quote.innerHTML="Celebrate every little victory 🎉";
+}
+
+if(type=="angel"){
+emoji.innerHTML="😇";
+mood.innerHTML="Angel";
+quote.innerHTML="Stay pure and positive 🤍";
+}
+
+if(type=="hug"){
+emoji.innerHTML="🤗";
+mood.innerHTML="Hug";
+quote.innerHTML="A warm hug can change a day 🤗";
+}
+
+if(type=="food"){
+emoji.innerHTML="😋";
+mood.innerHTML="Yummy";
+quote.innerHTML="Life is better with tasty food 🍕";
+}
+
+if(type=="think"){
+emoji.innerHTML="🤔";
+mood.innerHTML="Thinking";
+quote.innerHTML="Big ideas start with small thoughts 💡";
+}
+
+if(type=="wink"){
+emoji.innerHTML="😉";
+mood.innerHTML="Wink";
+quote.innerHTML="Have fun and enjoy life 😉";
+}
+
+if(type=="star"){
+emoji.innerHTML="🤩";
+mood.innerHTML="Starstruck";
+quote.innerHTML="Dream big and sparkle brighter ⭐";
+}
+
+}
+
+</script>
+
+</body>
+</html>
